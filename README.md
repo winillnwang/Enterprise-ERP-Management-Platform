@@ -27,7 +27,7 @@ Modular Monolith Architecture
 ## 開發進度
 
 - [x] Phase 0 — 需求分析與系統設計
-- [ ] Phase 1 — 專案環境與基礎架構建置
+- [x] Phase 1 — 專案環境與基礎架構建置
 
 ## Health Check API
 
